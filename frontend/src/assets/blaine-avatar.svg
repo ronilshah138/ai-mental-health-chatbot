@@ -1,0 +1,28 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A7C7E7" />
+      <stop offset="1" stop-color="#F4C2C2" />
+    </linearGradient>
+    <linearGradient id="inner" x1="12" y1="12" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9FBFF" />
+      <stop offset="1" stop-color="#FCEFF2" />
+    </linearGradient>
+    <linearGradient id="face" x1="24" y1="26" x2="72" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BFD7F4" />
+      <stop offset="1" stop-color="#F0B7B7" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="88" height="88" rx="44" fill="url(#bg)" />
+  <rect x="14" y="12" width="68" height="68" rx="34" fill="url(#inner)" />
+  <rect x="26" y="28" width="44" height="44" rx="22" fill="url(#face)" />
+  <circle cx="40" cy="48" r="3.2" fill="#2E3A59" opacity="0.55" />
+  <circle cx="56" cy="48" r="3.2" fill="#2E3A59" opacity="0.55" />
+  <path
+    d="M40 58C44 62 52 62 56 58"
+    stroke="#2E3A59"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    opacity="0.45"
+  />
+</svg>
